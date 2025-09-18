@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartoon Filter App</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Cartoon Filter App</h1>
+        <div class="options">
+            <div class="option">
+                <h2>Upload Image</h2>
+                <input type="file" id="image-upload" accept="image/*">
+                <button id="upload-image-btn">Upload and Process</button>
+            </div>
+            <div class="option">
+                <h2>Upload Video</h2>
+                <input type="file" id="video-upload" accept="video/*">
+                <button id="upload-video-btn">Upload and Process</button>
+            </div>
+            <div class="option">
+                <h2>Capture from Webcam</h2>
+                <video id="webcam" autoplay></video>
+                <button id="start-webcam-btn">Start Webcam</button>
+                <button id="capture-btn" disabled>Capture Frame</button>
+            </div>
+        </div>
+        <div id="loading" class="hidden">
+            <p>Processing...</p>
+        </div>
+        <div id="result" class="hidden">
+            <h2>Result</h2>
+            <div id="result-content"></div>
+            <a id="download-link" download>Download</a>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

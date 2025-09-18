@@ -1,0 +1,26 @@
+# TODO List for Cartoon Filter Web App
+
+- [x] Implement Flask backend in app.py with required endpoints:
+  - POST /upload-image
+  - POST /upload-video
+  - POST /capture-webcam
+  - GET /process-status
+- [x] Create frontend JavaScript in static/js/script.js for user interactions and AJAX calls
+  - [x] Handle image upload: file selection, POST to /upload-image, poll /process-status, display result
+  - [x] Handle video upload: file selection, POST to /upload-video, poll /process-status, display result
+  - [x] Handle webcam: start webcam stream, capture frame, POST to /capture-webcam, poll /process-status, display result
+  - [x] Show loading indicator during processing
+  - [x] Display result and provide download link
+- [x] Add responsive CSS styles in static/css/style.css
+  - [x] Style container, headings, options sections
+  - [x] Make buttons and inputs responsive
+  - [x] Style loading and result sections
+  - [x] Ensure mobile-friendly layout
+- [ ] Test integration of frontend and backend
+  - [ ] Run the Flask app locally
+  - [ ] Test each feature: upload image, video, webcam capture
+  - [ ] Check AJAX calls and status polling
+- [ ] Verify all features: image upload, video upload, webcam capture, processing, and download
+  - [ ] Ensure processing works correctly
+  - [ ] Verify download functionality
+  - [ ] Test on different devices/browsers
